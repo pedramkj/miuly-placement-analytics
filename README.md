@@ -2,6 +2,8 @@
 
 **An EdTech product analytics case study by Pedram Kojouri**
 
+[LinkedIn carousel PDF](publication/Miuly_Placement_Analytics_Carousel_Expanded_EN.pdf) · [Public case study report PDF](publication/Miuly_Placement_Analytics_Public_Report_EN.pdf)
+
 A learner finishes a placement test. Their reading answers suggest B1, but there is less evidence about their listening. Which lessons should the test recommend? At Miuly, I led the analytics work behind this product question. I investigated scoring behaviour, defined how to measure uncertain results, and proposed showing an approximate starting level with a short follow-up when two nearby levels were plausible.
 
 ## The decision
