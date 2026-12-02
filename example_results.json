@@ -1,0 +1,222 @@
+{
+  "data_type": "fictional portfolio demonstration",
+  "cases": 12,
+  "confirmed_only": {
+    "coverage": {
+      "numerator": 6,
+      "denominator": 12,
+      "percent": 50.0
+    },
+    "exact_agreement": {
+      "numerator": 5,
+      "denominator": 12,
+      "percent": 41.7
+    },
+    "exact_agreement_among_leveled": {
+      "numerator": 5,
+      "denominator": 6,
+      "percent": 83.3
+    },
+    "within_one_band": {
+      "numerator": 6,
+      "denominator": 12,
+      "percent": 50.0
+    },
+    "over_placement": {
+      "numerator": 0,
+      "denominator": 12,
+      "percent": 0.0
+    },
+    "under_placement": {
+      "numerator": 1,
+      "denominator": 12,
+      "percent": 8.3
+    },
+    "no_level": {
+      "numerator": 6,
+      "denominator": 12,
+      "percent": 50.0
+    },
+    "confusion_matrix": {
+      "Pre-A1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "A1": {
+        "Pre-A1": 0,
+        "A1": 1,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 1
+      },
+      "A2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 1,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 1
+      },
+      "B1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 1,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 2
+      },
+      "B2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 1,
+        "B2": 1,
+        "C1": 0,
+        "C2": 0,
+        "No level": 1
+      },
+      "C1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 1,
+        "C2": 0,
+        "No level": 1
+      },
+      "C2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      }
+    }
+  },
+  "approximate_with_follow_up": {
+    "coverage": {
+      "numerator": 11,
+      "denominator": 12,
+      "percent": 91.7
+    },
+    "exact_agreement": {
+      "numerator": 7,
+      "denominator": 12,
+      "percent": 58.3
+    },
+    "exact_agreement_among_leveled": {
+      "numerator": 7,
+      "denominator": 11,
+      "percent": 63.6
+    },
+    "within_one_band": {
+      "numerator": 11,
+      "denominator": 12,
+      "percent": 91.7
+    },
+    "over_placement": {
+      "numerator": 1,
+      "denominator": 12,
+      "percent": 8.3
+    },
+    "under_placement": {
+      "numerator": 3,
+      "denominator": 12,
+      "percent": 25.0
+    },
+    "no_level": {
+      "numerator": 1,
+      "denominator": 12,
+      "percent": 8.3
+    },
+    "confusion_matrix": {
+      "Pre-A1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "A1": {
+        "Pre-A1": 0,
+        "A1": 2,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "A2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 1,
+        "B1": 1,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "B1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 1,
+        "B1": 2,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "B2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 2,
+        "B2": 1,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      },
+      "C1": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 1,
+        "C2": 0,
+        "No level": 1
+      },
+      "C2": {
+        "Pre-A1": 0,
+        "A1": 0,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0,
+        "No level": 0
+      }
+    }
+  }
+}

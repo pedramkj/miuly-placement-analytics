@@ -1,0 +1,13 @@
+case_id,reference,confirmed_only,approximate_with_follow_up
+demo-01,A1,A1,A1
+demo-02,A2,A2,A2
+demo-03,B1,B1,B1
+demo-04,B2,B2,B2
+demo-05,C1,C1,C1
+demo-06,B2,B1,B1
+demo-07,A1,No level,A1
+demo-08,B1,No level,B1
+demo-09,B1,No level,A2
+demo-10,B2,No level,B1
+demo-11,A2,No level,B1
+demo-12,C1,No level,No level
